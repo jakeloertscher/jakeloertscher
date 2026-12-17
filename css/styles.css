@@ -11113,14 +11113,21 @@ body {
 
 .about-section {
   padding-top: 10rem;
-  background: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.9) 75%, rgba(0, 0, 0, 0.8) 100%);
+  background: #fff;
 }
 .about-section p {
   margin-bottom: 5rem;
 }
+.about-portrait {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 45%;
+}
 
 .projects-section {
   padding: 10rem 0;
+  background: #fff;
 }
 .projects-section .featured-text {
   padding: 2rem;
@@ -11162,6 +11169,7 @@ body {
 
 .contact-section {
   padding-top: 5rem;
+  background: #fff;
 }
 .contact-section .card {
   border: 0;
@@ -11186,16 +11194,16 @@ body {
   text-align: center;
   height: 3rem;
   width: 3rem;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.1);
   border-radius: 100%;
   line-height: 3rem;
-  color: rgba(255, 255, 255, 0.3);
+  color: rgba(0, 0, 0, 0.5);
 }
 .contact-section .social a:hover {
-  color: rgba(255, 255, 255, 0.5);
+  color: rgba(0, 0, 0, 0.75);
 }
 .contact-section .social a:active {
-  color: #fff;
+  color: #000;
 }
 
 .footer {
